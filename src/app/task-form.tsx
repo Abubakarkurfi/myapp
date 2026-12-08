@@ -1,1 +1,1 @@
-export { default } from '../features/tasks/screens/TaskFormScreen';
+export { default } from '../features/tasks/views/TaskFormScreen';

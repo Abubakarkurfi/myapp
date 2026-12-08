@@ -1,1 +1,1 @@
-export { default } from '../../features/dashboard/screens/HomeDashboardScreen';
+export { default } from '../../features/dashboard/views/HomeDashboardScreen';
